@@ -1,0 +1,97 @@
+{
+  "id": "button",
+  "cssFile": "src/components/button.css",
+  "name": "Botão",
+  "shortDescription": "Ação principal, secundária ou de contorno, inclusive como link.",
+  "description": "Dispara uma ação. Sem modificador, é o primário. Pode ser button ou link com a mesma aparência.",
+  "category": "acao",
+  "previewPages": ["botao"],
+  "synonyms": {
+    "pt": ["botao", "botão", "btn"],
+    "en": ["button", "btn"]
+  },
+  "whenToUse": [
+    "Quando a pessoa precisa disparar uma ação, como salvar ou enviar.",
+    "Quando um link deve parecer botão, com a.ds-button."
+  ],
+  "whenNotToUse": [
+    "Para navegar no meio de um texto: use Link.",
+    "Para ligar e desligar uma opção: use Switch ou Alternar."
+  ],
+  "examples": [
+    {
+      "id": "variantes",
+      "title": "Variantes",
+      "html": "<button class=\"ds-button\" type=\"button\">Primário</button>\n<button class=\"ds-button ds-button--secondary\" type=\"button\">Secundário</button>\n<button class=\"ds-button ds-button--outline\" type=\"button\">Contorno</button>\n<a class=\"ds-button\" href=\"/destino\">Link botão</a>\n<button class=\"ds-button ds-button--icon\" type=\"button\" aria-label=\"Voltar ao topo\"><svg viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M8 12.5V3.5M4 7.2 8 3.5l4 3.7\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "previewFragment": "catalog/fragments/botao/exemplo-variantes.html"
+    },
+    {
+      "id": "desabilitado",
+      "title": "Desabilitado",
+      "html": "<button class=\"ds-button\" type=\"button\" disabled>Primário desabilitado</button>\n<button class=\"ds-button ds-button--secondary\" type=\"button\" disabled>Secundário desabilitado</button>\n<button class=\"ds-button ds-button--outline\" type=\"button\" disabled>Contorno desabilitado</button>",
+      "previewFragment": "catalog/fragments/botao/exemplo-desabilitado.html"
+    },
+    {
+      "id": "indisponivel",
+      "title": "Indisponível",
+      "html": "<button class=\"ds-button\" type=\"button\" aria-disabled=\"true\">Primário indisponível</button>\n<button class=\"ds-button ds-button--secondary\" type=\"button\" aria-disabled=\"true\">Secundário indisponível</button>\n<button class=\"ds-button ds-button--outline\" type=\"button\" aria-disabled=\"true\">Contorno indisponível</button>",
+      "previewFragment": "catalog/fragments/botao/exemplo-indisponivel.html"
+    },
+    {
+      "id": "palavra-longa",
+      "title": "Palavra longa",
+      "html": "<button class=\"ds-button\" type=\"button\">PneumonoultramicroscopicsilicovolcanoconiosisNaoPodeVazarDoBotao</button>",
+      "previewFragment": "catalog/fragments/botao/exemplo-palavra-longa.html"
+    }
+  ],
+  "fragments": {
+    "comoUsar": "catalog/fragments/botao/como-usar.html",
+    "comoUsarTexto": "catalog/fragments/botao/como-usar-texto.html",
+    "composicao": "catalog/fragments/botao/composicao.html",
+    "variantes": "catalog/fragments/botao/variantes.html",
+    "estados": "catalog/fragments/botao/estados.html",
+    "acessibilidade": "catalog/fragments/botao/acessibilidade.html",
+    "app": "catalog/fragments/botao/app.html"
+  },
+  "classes": [
+    { "name": "ds-button", "role": "base", "description": "Botão primário, ou link com essa aparência." },
+    { "name": "ds-button--secondary", "role": "variant", "description": "Variante secundária." },
+    { "name": "ds-button--outline", "role": "variant", "description": "Variante de contorno." },
+    { "name": "ds-button--icon", "role": "size", "description": "Só ícone, 40px por 40px." }
+  ],
+  "attributes": [
+    { "name": "disabled", "values": ["presença"], "required": false, "setBy": "html", "description": "Bloqueia o botão." },
+    { "name": "aria-disabled", "values": ["true"], "required": false, "setBy": "app", "description": "Visual de indisponível. O teclado continua com o app." },
+    { "name": "type", "values": ["button", "submit", "reset"], "required": false, "setBy": "html", "description": "Tipo do botão. O exemplo usa button." },
+    { "name": "href", "values": ["url"], "required": false, "setBy": "html", "description": "Obrigatório quando o controle é um link com aparência de botão." }
+  ],
+  "cssProperties": [
+    { "name": "--ds-button-primary-bg", "values": ["cor"], "required": false, "setBy": "theme", "description": "Fundo do primário." },
+    { "name": "--ds-button-primary-fg", "values": ["cor"], "required": false, "setBy": "theme", "description": "Texto do primário." },
+    { "name": "--ds-button-primary-bg-hover", "values": ["cor"], "required": false, "setBy": "theme", "description": "Fundo do primário no hover." },
+    { "name": "--ds-button-secondary-bg", "values": ["cor"], "required": false, "setBy": "theme", "description": "Fundo do secundário." },
+    { "name": "--ds-button-secondary-fg", "values": ["cor"], "required": false, "setBy": "theme", "description": "Texto do secundário." },
+    { "name": "--ds-button-secondary-bg-hover", "values": ["cor"], "required": false, "setBy": "theme", "description": "Fundo do secundário no hover." }
+  ],
+  "variants": [
+    { "id": "primary", "className": null, "description": "Padrão, sem modificador." },
+    { "id": "secondary", "className": "ds-button--secondary", "description": "Ação secundária." },
+    { "id": "outline", "className": "ds-button--outline", "description": "Contorno." }
+  ],
+  "sizes": [
+    { "id": "icon", "className": "ds-button--icon", "description": "Quadrado de 40px, só ícone." }
+  ],
+  "states": [
+    { "id": "hover", "how": "CSS :hover:not(:disabled)" },
+    { "id": "focus", "how": "Anel :focus-visible" },
+    { "id": "disabled", "how": "atributo disabled" },
+    { "id": "aria-disabled", "how": "aria-disabled=\"true\"; o teclado fica com o app" }
+  ],
+  "accessibility": "O nome acessível é o texto. Botão só com ícone precisa de aria-label.",
+  "javascript": {
+    "libraryProvidesJs": false,
+    "appMustHandle": ["texto", "type", "href do link com aparência de botão", "ação do clique", "bloquear teclado quando aria-disabled"]
+  },
+  "related": ["link", "button-group", "toggle", "spinner", "badge"],
+  "dependsOn": []
+}

@@ -1,0 +1,45 @@
+{
+  "fallback": {
+    "id": "fallback",
+    "name": "Fallback",
+    "cssFile": "src/tokens/semantic.css"
+  },
+  "brands": [
+    {
+      "id": "itau",
+      "name": "Itaú",
+      "cssFile": "src/themes/itau.css",
+      "approximateColors": true
+    },
+    {
+      "id": "nubank",
+      "name": "Nubank",
+      "cssFile": "src/themes/nubank.css",
+      "approximateColors": true
+    },
+    {
+      "id": "b3",
+      "name": "B3",
+      "cssFile": "src/themes/b3.css",
+      "approximateColors": false
+    },
+    {
+      "id": "mercadopago",
+      "name": "Mercado Pago",
+      "cssFile": "src/themes/mercadopago.css",
+      "approximateColors": true
+    },
+    {
+      "id": "ds",
+      "name": "DS",
+      "cssFile": "src/themes/ds.css",
+      "approximateColors": false
+    }
+  ],
+  "applyExample": "<html lang=\"pt-BR\" data-brand=\"nubank\">",
+  "notes": [
+    "Itaú, Nubank e Mercado Pago usam cores aproximadas.",
+    "Só existe o modo claro.",
+    "Não há vínculo com as marcas, como diz o README."
+  ]
+}

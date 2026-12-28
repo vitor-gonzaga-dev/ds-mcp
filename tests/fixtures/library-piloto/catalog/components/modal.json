@@ -1,0 +1,108 @@
+{
+  "id": "modal",
+  "cssFile": "src/components/modal.css",
+  "name": "Modal",
+  "shortDescription": "Janela no centro, com fundo escurecido. O dialog nativo prende o foco enquanto está aberto.",
+  "description": "Dialog no centro da tela, com fundo escurecido. As larguras pequena, padrão e grande mudam o tamanho. A confirmação destaca a ação destrutiva.",
+  "category": "sobreposicao",
+  "previewPages": ["modal"],
+  "synonyms": {
+    "pt": ["modal", "janela", "dialogo", "diálogo"],
+    "en": ["modal", "dialog"]
+  },
+  "whenToUse": [
+    "Quando a pessoa precisa concluir uma tarefa curta no centro da tela, com o fundo escurecido.",
+    "Quando a ação pede confirmação, inclusive uma ação destrutiva."
+  ],
+  "whenNotToUse": [
+    "Para um painel que entra pela lateral: use Gaveta.",
+    "Para um painel preso a um gatilho: use Popover."
+  ],
+  "examples": [
+    {
+      "id": "padrao",
+      "title": "Padrão",
+      "html": "<button class=\"ds-button\" type=\"button\" command=\"show-modal\" commandfor=\"editar\">Abrir modal</button>\n<dialog class=\"ds-modal\" id=\"editar\" aria-labelledby=\"editar-titulo\">\n  <div class=\"ds-modal__header\">\n    <h2 class=\"ds-modal__title\" id=\"editar-titulo\">Editar pedido</h2>\n    <button class=\"ds-modal__close\" type=\"button\" command=\"close\" commandfor=\"editar\" aria-label=\"Fechar\"><svg viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 4l8 8M12 4l-8 8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg></button>\n  </div>\n  <div class=\"ds-modal__body\"><p>Altere o endereço de entrega antes de confirmar.</p></div>\n  <div class=\"ds-modal__footer\">\n    <button class=\"ds-button ds-button--outline\" type=\"button\" command=\"close\" commandfor=\"editar\">Cancelar</button>\n    <button class=\"ds-button\" type=\"button\" command=\"close\" commandfor=\"editar\">Salvar</button>\n  </div>\n</dialog>",
+      "previewFragment": "catalog/fragments/modal/exemplo-padrao.html"
+    },
+    {
+      "id": "estatico",
+      "title": "Estático",
+      "html": "<dialog class=\"ds-modal\" id=\"modal-estatico\" open aria-labelledby=\"modal-estatico-titulo\">\n  <div class=\"ds-modal__header\">\n    <h2 class=\"ds-modal__title\" id=\"modal-estatico-titulo\">Editar pedido</h2>\n    <button class=\"ds-modal__close\" type=\"button\" aria-label=\"Fechar\"><svg viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 4l8 8M12 4l-8 8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg></button>\n  </div>\n  <div class=\"ds-modal__body\">\n    <p>Este exemplo fica aberto dentro da moldura, sem cobrir a página.</p>\n  </div>\n  <div class=\"ds-modal__footer\">\n    <button class=\"ds-button ds-button--outline\" type=\"button\">Cancelar</button>\n    <button class=\"ds-button\" type=\"button\">Salvar</button>\n  </div>\n</dialog>",
+      "previewFragment": "catalog/fragments/modal/exemplo-estatico.html"
+    },
+    {
+      "id": "pequeno",
+      "title": "Pequeno",
+      "html": "<button class=\"ds-button ds-button--outline\" type=\"button\" command=\"show-modal\" commandfor=\"modal-sm\">Abrir pequeno</button>\n<dialog class=\"ds-modal ds-modal--sm\" id=\"modal-sm\" aria-labelledby=\"modal-sm-titulo\">\n  <div class=\"ds-modal__header\">\n    <h2 class=\"ds-modal__title\" id=\"modal-sm-titulo\">Aviso curto</h2>\n    <button class=\"ds-modal__close\" type=\"button\" command=\"close\" commandfor=\"modal-sm\" aria-label=\"Fechar\"><svg viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 4l8 8M12 4l-8 8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg></button>\n  </div>\n  <div class=\"ds-modal__body\"><p>A largura pequena serve para um recado.</p></div>\n  <div class=\"ds-modal__footer\">\n    <button class=\"ds-button\" type=\"button\" command=\"close\" commandfor=\"modal-sm\">Entendi</button>\n  </div>\n</dialog>",
+      "previewFragment": "catalog/fragments/modal/exemplo-pequeno.html"
+    },
+    {
+      "id": "grande",
+      "title": "Grande",
+      "html": "<button class=\"ds-button ds-button--outline\" type=\"button\" command=\"show-modal\" commandfor=\"modal-lg\">Abrir grande</button>\n<dialog class=\"ds-modal ds-modal--lg\" id=\"modal-lg\" aria-labelledby=\"modal-lg-titulo\">\n  <div class=\"ds-modal__header\">\n    <h2 class=\"ds-modal__title\" id=\"modal-lg-titulo\">Detalhe do pedido</h2>\n    <button class=\"ds-modal__close\" type=\"button\" command=\"close\" commandfor=\"modal-lg\" aria-label=\"Fechar\"><svg viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 4l8 8M12 4l-8 8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg></button>\n  </div>\n  <div class=\"ds-modal__body\"><p>A largura grande cabe um formulário com mais campos.</p></div>\n  <div class=\"ds-modal__footer\">\n    <button class=\"ds-button\" type=\"button\" command=\"close\" commandfor=\"modal-lg\">Fechar</button>\n  </div>\n</dialog>",
+      "previewFragment": "catalog/fragments/modal/exemplo-grande.html"
+    },
+    {
+      "id": "confirmacao",
+      "title": "Confirmação",
+      "html": "<button class=\"ds-button ds-button--outline\" type=\"button\" command=\"show-modal\" commandfor=\"modal-confirma\">Excluir pedido</button>\n<dialog class=\"ds-modal ds-modal--sm ds-modal--confirm\" id=\"modal-confirma\" aria-labelledby=\"modal-confirma-titulo\">\n  <div class=\"ds-modal__header\">\n    <h2 class=\"ds-modal__title\" id=\"modal-confirma-titulo\">Excluir este pedido?</h2>\n    <button class=\"ds-modal__close\" type=\"button\" command=\"close\" commandfor=\"modal-confirma\" aria-label=\"Fechar\"><svg viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 4l8 8M12 4l-8 8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg></button>\n  </div>\n  <div class=\"ds-modal__body\"><p>Esta ação não pode ser desfeita.</p></div>\n  <div class=\"ds-modal__footer\">\n    <button class=\"ds-button ds-button--outline\" type=\"button\" command=\"close\" commandfor=\"modal-confirma\">Cancelar</button>\n    <button class=\"ds-button ds-modal__danger\" type=\"button\" command=\"close\" commandfor=\"modal-confirma\">Excluir</button>\n  </div>\n</dialog>",
+      "previewFragment": "catalog/fragments/modal/exemplo-confirmacao.html"
+    },
+    {
+      "id": "corpo-longo",
+      "title": "Corpo longo",
+      "html": "<button class=\"ds-button ds-button--outline\" type=\"button\" command=\"show-modal\" commandfor=\"modal-longo\">Abrir texto longo</button>\n<dialog class=\"ds-modal\" id=\"modal-longo\" aria-labelledby=\"modal-longo-titulo\">\n  <div class=\"ds-modal__header\">\n    <h2 class=\"ds-modal__title\" id=\"modal-longo-titulo\">Termos</h2>\n    <button class=\"ds-modal__close\" type=\"button\" command=\"close\" commandfor=\"modal-longo\" aria-label=\"Fechar\"><svg viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M4 4l8 8M12 4l-8 8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg></button>\n  </div>\n  <div class=\"ds-modal__body\">\n    <p>PneumonoultramicroscopicsilicovolcanoconiosisNaoPodeVazarDoModal. O corpo rola quando o texto passa da altura.</p>\n    <p>Linha seguinte para mostrar a rolagem do corpo.</p>\n  </div>\n  <div class=\"ds-modal__footer\">\n    <button class=\"ds-button\" type=\"button\" command=\"close\" commandfor=\"modal-longo\">Fechar</button>\n  </div>\n</dialog>",
+      "previewFragment": "catalog/fragments/modal/exemplo-corpo-longo.html"
+    }
+  ],
+  "fragments": {
+    "comoUsar": "catalog/fragments/modal/como-usar.html",
+    "comoUsarTexto": "catalog/fragments/modal/como-usar-texto.html",
+    "composicao": "catalog/fragments/modal/composicao.html",
+    "variantes": "catalog/fragments/modal/variantes.html",
+    "estados": "catalog/fragments/modal/estados.html",
+    "acessibilidade": "catalog/fragments/modal/acessibilidade.html",
+    "app": "catalog/fragments/modal/app.html"
+  },
+  "classes": [
+    { "name": "ds-modal", "role": "base", "description": "Dialog do modal." },
+    { "name": "ds-modal--sm", "role": "size", "description": "Largura pequena." },
+    { "name": "ds-modal--lg", "role": "size", "description": "Largura grande." },
+    { "name": "ds-modal--confirm", "role": "variant", "description": "Confirmação." },
+    { "name": "ds-modal__header", "role": "part", "description": "Cabeçalho." },
+    { "name": "ds-modal__title", "role": "part", "description": "Título." },
+    { "name": "ds-modal__close", "role": "part", "description": "Fechar." },
+    { "name": "ds-modal__body", "role": "part", "description": "Corpo que rola." },
+    { "name": "ds-modal__footer", "role": "part", "description": "Ações." },
+    { "name": "ds-modal__danger", "role": "variant", "description": "Ação destrutiva." }
+  ],
+  "attributes": [
+    { "name": "open", "values": ["presença"], "required": false, "setBy": "html", "description": "Dialog aberto. O CSS só define display com [open]." },
+    { "name": "command", "values": ["show-modal", "close"], "required": false, "setBy": "html", "description": "Abre ou fecha o dialog." },
+    { "name": "commandfor", "values": ["id"], "required": false, "setBy": "html", "description": "Id do dialog." },
+    { "name": "aria-labelledby", "values": ["id"], "required": true, "setBy": "html", "description": "Liga o dialog ao título." }
+  ],
+  "cssProperties": [
+    { "name": "--ds-modal-width", "values": ["20rem", "28rem", "40rem"], "required": false, "setBy": "app", "description": "Largura. Padrão 28rem no var()." }
+  ],
+  "variants": [
+    { "id": "confirm", "className": "ds-modal--confirm", "description": "Confirmação, com a ação destrutiva." }
+  ],
+  "sizes": [
+    { "id": "sm", "className": "ds-modal--sm", "description": "Largura pequena, 20rem." },
+    { "id": "lg", "className": "ds-modal--lg", "description": "Largura grande, 40rem." }
+  ],
+  "states": [
+    { "id": "open", "how": "atributo open no dialog" },
+    { "id": "hover", "how": "hover nos botões e no fechar" },
+    { "id": "focus", "how": "Anel :focus-visible; o dialog nativo prende o foco" }
+  ],
+  "accessibility": "O título se liga com aria-labelledby. O fechar precisa de nome. O showModal() prende o foco.",
+  "javascript": {
+    "libraryProvidesJs": false,
+    "appMustHandle": ["abrir", "fechar", "prender o foco", "devolver o foco", "showModal() quando command não existir"]
+  },
+  "related": ["drawer", "popover"],
+  "dependsOn": ["button"]
+}

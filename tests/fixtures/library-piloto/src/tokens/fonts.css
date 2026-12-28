@@ -1,0 +1,37 @@
+/* Tipografia compartilhada. Stack de sistema, igual para todas as marcas. */
+
+:root {
+  --ds-font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  --ds-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+
+  /* Tamanhos: 12, 14, 16, 20, 24, 32, 40 */
+  --ds-font-size-xs: 0.75rem;
+  --ds-font-size-sm: 0.875rem;
+  --ds-font-size-md: 1rem;
+  --ds-font-size-lg: 1.25rem;
+  --ds-font-size-xl: 1.5rem;
+  --ds-font-size-2xl: 2rem;
+  --ds-font-size-3xl: 2.5rem;
+
+  --ds-font-weight-regular: 400;
+  --ds-font-weight-medium: 500;
+  --ds-font-weight-bold: 700;
+
+  --ds-line-height-tight: 1.25;
+  --ds-line-height-base: 1.5;
+
+  /* Papéis tipográficos */
+  --ds-text-body-family: var(--ds-font-family);
+  --ds-text-body-size: var(--ds-font-size-md);
+  --ds-text-body-weight: var(--ds-font-weight-regular);
+  --ds-text-body-line: var(--ds-line-height-base);
+
+  --ds-text-small-size: var(--ds-font-size-sm);
+  --ds-text-caption-size: var(--ds-font-size-xs);
+
+  --ds-text-heading-family: var(--ds-font-family);
+  --ds-text-heading-weight: var(--ds-font-weight-bold);
+  --ds-text-heading-line: var(--ds-line-height-tight);
+}

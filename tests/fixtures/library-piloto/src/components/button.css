@@ -1,0 +1,98 @@
+/* Botão. Consome tokens da fundação; medidas fixas: altura de 40px numa linha, quadrado de 40px no só ícone, borda e opacidade do desabilitado. */
+
+.ds-button {
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 2.5rem;
+  /* Uma linha continua com 40px: o padding completa a altura depois da borda e da linha. */
+  padding: calc((2.5rem - 1.25em - 2px) / 2) var(--ds-space-3);
+  border: 1px solid transparent;
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-button-primary-bg);
+  color: var(--ds-button-primary-fg);
+  font-family: var(--ds-font-family);
+  font-size: var(--ds-font-size-md);
+  font-weight: var(--ds-font-weight-medium);
+  line-height: var(--ds-line-height-tight);
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: break-word;
+  vertical-align: middle;
+  cursor: pointer;
+  transition:
+    background-color var(--ds-duration-fast) var(--ds-ease-standard),
+    border-color var(--ds-duration-fast) var(--ds-ease-standard),
+    color var(--ds-duration-fast) var(--ds-ease-standard);
+}
+
+.ds-button:hover:not(:disabled) {
+  background: var(--ds-button-primary-bg-hover);
+  color: var(--ds-button-primary-fg);
+}
+
+.ds-button--secondary {
+  background: var(--ds-button-secondary-bg);
+  color: var(--ds-button-secondary-fg);
+}
+
+.ds-button--secondary:hover:not(:disabled) {
+  background: var(--ds-button-secondary-bg-hover);
+  color: var(--ds-button-secondary-fg);
+}
+
+.ds-button--outline {
+  background: transparent;
+  border-color: var(--ds-color-link);
+  color: var(--ds-color-link);
+}
+
+.ds-button--outline:hover:not(:disabled) {
+  background: var(--ds-color-surface);
+  border-color: var(--ds-color-link-hover);
+  color: var(--ds-color-link-hover);
+}
+
+.ds-button:disabled,
+.ds-button[aria-disabled="true"] {
+  opacity: 0.55;
+}
+
+.ds-button:disabled {
+  cursor: not-allowed;
+}
+
+.ds-button[aria-disabled="true"] {
+  pointer-events: none;
+}
+
+/* O vão entre ícone, texto e contagem era o gap do flex. */
+.ds-button .ds-spinner,
+.ds-button .ds-badge {
+  vertical-align: middle;
+}
+
+.ds-button .ds-spinner {
+  margin-inline-end: var(--ds-space-2);
+}
+
+.ds-button .ds-badge {
+  margin-inline-start: var(--ds-space-2);
+}
+
+/* Só ícone: 40px por 40px, padding 0 e o desenho no centro. O nome fica no aria-label. */
+.ds-button--icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  min-width: 2.5rem;
+  padding: 0;
+}
+
+.ds-button--icon svg {
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+}

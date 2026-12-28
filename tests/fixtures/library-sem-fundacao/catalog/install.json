@@ -1,0 +1,6 @@
+{
+  "base": ["ds-components/src/tokens/semantic.css"],
+  "componentOrder": ["button"],
+  "installCommandTemplate": "npm install ds-components@{version}",
+  "patternClasses": []
+}

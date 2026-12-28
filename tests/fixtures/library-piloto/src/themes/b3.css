@@ -1,0 +1,48 @@
+/* B3 — light. Paleta oficial; text-muted, border e papéis de status definidos por nós. */
+
+[data-brand="b3"] {
+  --ds-color-primary: #1818b7; /* Azul Vibrante */
+  --ds-color-primary-hover: #0a0349; /* Azul Profundo */
+  --ds-color-on-primary: #ffffff; /* contraste ~11,3:1 */
+
+  --ds-color-secondary: #ffcd00; /* Amarelo */
+  --ds-color-on-secondary: #0a0349;
+
+  --ds-color-bg: #ffffff;
+  --ds-color-surface: #dde9f6; /* Azul Céu Vivo */
+
+  --ds-color-text: #0a0349;
+  --ds-color-text-muted: #5a5a7a;
+  --ds-color-border: #c5d3e8;
+
+  --ds-color-success: #17a048; /* ~3,4:1 */
+  --ds-color-warning: #ffcd00; /* só preenchimento */
+  --ds-color-error: #ea5744; /* ~3,5:1 */
+  --ds-color-error-text: #b33428; /* texto e borda inválida; passa 4,5:1 em bg e surface */
+
+  --ds-color-link: var(--ds-color-primary);
+  --ds-color-link-hover: var(--ds-color-primary-hover);
+  --ds-color-focus: var(--ds-color-primary);
+
+  --ds-button-primary-bg: var(--ds-color-primary);
+  --ds-button-primary-bg-hover: var(--ds-color-primary-hover);
+  --ds-button-primary-fg: var(--ds-color-on-primary);
+  --ds-button-secondary-bg: var(--ds-color-secondary);
+  --ds-button-secondary-bg-hover: #e0b400;
+  --ds-button-secondary-fg: var(--ds-color-on-secondary);
+
+  --ds-status-neutral-text: var(--ds-color-text);
+  --ds-status-primary-bg: #dcdcf4;
+  --ds-status-primary-text: var(--ds-color-link-hover);
+  --ds-status-error-text: var(--ds-color-error-text);
+  --ds-status-primary-soft: #f0f0fa;
+  --ds-status-primary-line: #c8c8ee;
+  --ds-status-primary-solid: var(--ds-button-primary-bg);
+
+  --ds-chart-1: #2f3fd4;
+  --ds-chart-2: #d97200;
+  --ds-chart-3: #1c86c9;
+  --ds-chart-4: #d6457f;
+  --ds-chart-5: #c79000;
+  --ds-chart-6: #1a9a6c;
+}

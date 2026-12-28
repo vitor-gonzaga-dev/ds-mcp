@@ -1,0 +1,28 @@
+{
+  "id": "button",
+  "cssFile": "src/components/button.css",
+  "name": "Botão",
+  "shortDescription": "Ação principal.",
+  "description": "Dispara uma ação.",
+  "category": "acao",
+  "previewPages": ["botao"],
+  "synonyms": { "pt": ["botao"], "en": ["button"] },
+  "whenToUse": ["Quando a pessoa precisa disparar uma ação."],
+  "whenNotToUse": [],
+  "examples": [
+    {
+      "id": "variantes",
+      "title": "Variantes",
+      "html": "<button class=\"ds-button\" type=\"button\">Primário</button>",
+      "previewFragment": ""
+    }
+  ],
+  "fragments": {},
+  "classes": [{ "name": "ds-button", "role": "base", "description": "Botão primário." }],
+  "attributes": [],
+  "cssProperties": [],
+  "accessibility": "O nome acessível é o texto.",
+  "javascript": { "libraryProvidesJs": false, "appMustHandle": [] },
+  "related": [],
+  "dependsOn": []
+}

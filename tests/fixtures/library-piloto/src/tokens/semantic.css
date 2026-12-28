@@ -1,0 +1,82 @@
+/* Cores semânticas padrão (fallback light). Cada marca sobrescreve estes papéis. */
+
+:root {
+  --ds-color-primary: #0d6efd;
+  --ds-color-primary-hover: #0b5ed7;
+  --ds-color-on-primary: #ffffff;
+
+  --ds-color-secondary: #6c757d;
+  --ds-color-on-secondary: #ffffff;
+
+  --ds-color-bg: #ffffff;
+  --ds-color-surface: #f8f9fa;
+
+  --ds-color-text: #212529;
+  --ds-color-text-muted: #687078;
+  --ds-color-border: #dee2e6;
+  /* Borda de controle: --ds-color-border é claro demais para 3:1. */
+  --ds-color-border-strong: #6c757d;
+  --ds-color-border-strong-hover: #495057;
+  /* Esqueleto de carregamento: não é texto nem controle. --ds-color-border e --ds-status-neutral-bg quase somem no surface da B3. Este cinza claro aparece sobre o branco e sobre o surface da B3. */
+  --ds-color-placeholder: #c3cad1;
+
+  --ds-color-success: #198754;
+  --ds-color-warning: #ffc107;
+  --ds-color-error: #dc3545;
+  /* Texto e borda de campo inválido: o error padrão fica abaixo de 4,5:1 em surface. */
+  --ds-color-error-text: #c82333;
+
+  --ds-color-link: #0b5ed7;
+  --ds-color-link-hover: #084298;
+  --ds-color-focus: var(--ds-color-primary);
+
+  --ds-button-primary-bg: var(--ds-color-primary);
+  --ds-button-primary-bg-hover: var(--ds-color-primary-hover);
+  --ds-button-primary-fg: var(--ds-color-on-primary);
+  --ds-button-secondary-bg: var(--ds-color-secondary);
+  --ds-button-secondary-bg-hover: #565e64;
+  --ds-button-secondary-fg: var(--ds-color-on-secondary);
+
+  /* Status com fundo e texto: as cores --ds-color-success/warning/error não passam 4,5:1 em várias marcas. Badge e alerta usam estes pares. */
+  --ds-status-neutral-bg: #e9ecef;
+  --ds-status-neutral-text: var(--ds-color-text);
+  --ds-status-primary-bg: #dbe9ff;
+  --ds-status-primary-text: var(--ds-color-link-hover);
+  --ds-status-success-bg: #d1e7dd;
+  --ds-status-success-text: #0f5132;
+  --ds-status-warning-bg: #fff3cd;
+  --ds-status-warning-text: #664d03;
+  --ds-status-error-bg: #fde8ea;
+  --ds-status-error-text: var(--ds-color-error-text);
+  /* Info: o par de fundo e texto do badge, no mesmo papel dos outros estados. */
+  --ds-status-info-bg: #dbe9ff;
+  --ds-status-info-text: #084298;
+
+  /* Soft: fundo do alerta. Line: borda decorativa. Solid: ícone, preenchimento e ponto; texto branco por cima passa 4,5:1. O ícone passa 3:1 sobre o soft. */
+  --ds-status-success-soft: #f0faf4;
+  --ds-status-success-line: #bfe5cd;
+  --ds-status-success-solid: #1a7f42;
+  --ds-status-warning-soft: #fff9eb;
+  --ds-status-warning-line: #f3dca2;
+  --ds-status-warning-solid: #9a5b00;
+  --ds-status-error-soft: #fef4f4;
+  --ds-status-error-line: #f6caca;
+  --ds-status-error-solid: #c82333;
+  --ds-status-info-soft: #f0f6ff;
+  --ds-status-info-line: #c5dafa;
+  --ds-status-info-solid: #1f62c9;
+  /* Marca: o botão primário passa 3:1 sobre o soft, então o solid é esse tom. Soft, line e solid mudam com a marca e voltam a ser declarados nos 4 temas. */
+  --ds-status-primary-soft: #f0f6ff;
+  --ds-status-primary-line: #c5dafa;
+  --ds-status-primary-solid: var(--ds-button-primary-bg);
+
+  /* Séries de gráfico, já validadas para daltonismo. A ordem não muda. Algumas ficam abaixo de 3:1; por isso há legenda e tabela. */
+  --ds-chart-1: #0d6efd;
+  --ds-chart-2: #d97200;
+  --ds-chart-3: #1a9a6c;
+  --ds-chart-4: #6a4ce2;
+  --ds-chart-5: #c79000;
+  --ds-chart-6: #d6457f;
+  --ds-chart-grid: #e9ecef;
+  --ds-chart-axis: #6c757d;
+}

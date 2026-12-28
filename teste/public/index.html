@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-brand="ds">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Teste do MCP ds-components</title>
+    <link rel="stylesheet" href="/ds.css" />
+    <link rel="stylesheet" href="/layout.css" />
+  </head>
+  <body class="teste-page">
+    <a class="ds-link ds-sr-only ds-sr-only-focusable" href="#conteudo">Saltar para o conteúdo</a>
+    <header class="ds-header ds-header--sticky">
+      <div class="ds-header__inner">
+        <a class="ds-header__brand" href="/">
+          <img class="teste-logo" src="/logo.svg" alt="ds-components" width="143" height="27" />
+          <span class="ds-header__brand-name">Teste do MCP</span>
+        </a>
+        <nav class="ds-header__nav teste-header-nav" aria-label="Seções da aplicação">
+          <a class="ds-header__link" href="#conexao"><span class="ds-header__link-text">Conexão</span></a>
+          <a class="ds-header__link" href="#ferramentas"><span class="ds-header__link-text">Ferramentas</span></a>
+          <a class="ds-header__link" href="#resposta"><span class="ds-header__link-text">Resposta</span></a>
+        </nav>
+        <button class="ds-header__toggle" type="button" id="menu-toggle" popovertarget="menu-celular" aria-label="Menu" aria-controls="menu-celular" aria-expanded="false">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 4h11M2.5 8h11M2.5 12h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </header>
+    <nav class="ds-sidebar ds-sidebar--drawer" popover id="menu-celular" aria-label="Seções da aplicação">
+      <div class="ds-sidebar__body">
+        <ul class="ds-sidebar__list">
+          <li><a class="ds-sidebar__link" href="#conexao"><span class="ds-sidebar__label">Conexão</span></a></li>
+          <li><a class="ds-sidebar__link" href="#ferramentas"><span class="ds-sidebar__label">Ferramentas</span></a></li>
+          <li><a class="ds-sidebar__link" href="#resposta"><span class="ds-sidebar__label">Resposta</span></a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="teste-main" id="conteudo" tabindex="-1">
+      <div class="teste-hero">
+        <h1>Teste das ferramentas</h1>
+        <p>Ligue o MCP e experimente as ferramentas para consultar os componentes, os temas e a fundação da biblioteca.</p>
+      </div>
+
+      <div id="aviso-vivo" class="ds-sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+      <div class="teste-grid">
+        <div class="teste-stack">
+          <article class="ds-card" id="conexao" tabindex="-1">
+            <div class="ds-card__header">
+              <h2 class="ds-card__title teste-card-title">Conexão</h2>
+            </div>
+            <div class="ds-card__body teste-stack">
+              <div class="ds-field">
+                <div class="ds-switch-row">
+                  <input
+                    class="ds-switch"
+                    id="mcp-switch"
+                    name="mcp-switch"
+                    type="checkbox"
+                    role="switch"
+                    aria-describedby="mcp-ajuda"
+                  />
+                  <span class="ds-switch__track" aria-hidden="true">
+                    <span class="ds-switch__thumb"></span>
+                  </span>
+                  <label class="ds-label" for="mcp-switch">Ligar o MCP</label>
+                </div>
+                <p class="ds-help" id="mcp-ajuda">
+                  Liga o servidor MCP deste computador.
+                </p>
+              </div>
+              <div class="teste-status">
+                <span class="ds-badge" id="estado-badge">Desligado</span>
+                <span class="ds-badge ds-badge--primary" id="versao-badge">
+                  Biblioteca: —
+                </span>
+              </div>
+              <div id="conexao-alerta" hidden></div>
+            </div>
+          </article>
+
+          <article class="ds-card" id="ferramentas" tabindex="-1">
+            <div class="ds-card__header">
+              <h2 class="ds-card__title teste-card-title">Ferramentas</h2>
+            </div>
+            <div class="ds-card__body teste-stack">
+              <div id="ferramentas-vazio" class="ds-empty">
+                <span class="ds-empty__icon" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none">
+                    <path
+                      d="M2.5 5.2 8 2.5l5.5 2.7v5.6L8 13.5 2.5 10.8V5.2Z"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+                <p class="ds-empty__title">MCP desligado</p>
+                <p class="ds-empty__text">
+                  Ligue o MCP para ver as ferramentas disponíveis.
+                </p>
+              </div>
+              <ul class="ds-list ds-list--divided teste-tool-list" id="ferramentas-lista" aria-label="Ferramentas do MCP" hidden></ul>
+              <form class="teste-form" id="tool-form" aria-label="Chamada da ferramenta escolhida" hidden>
+                <div id="tool-fields" class="teste-stack"></div>
+                <button class="ds-button" type="submit">Chamar ferramenta</button>
+              </form>
+              <div class="teste-shortcuts" id="atalhos" hidden role="group" aria-labelledby="atalhos-titulo">
+                <p class="teste-muted" id="atalhos-titulo">Experimente</p>
+                <div class="teste-row">
+                  <button class="ds-link teste-link-button" type="button" data-atalho="botao">Botão</button>
+                  <button class="ds-link teste-link-button" type="button" data-atalho="select">Select</button>
+                  <button class="ds-link teste-link-button" type="button" data-atalho="bunny">Sugestão</button>
+                  <button class="ds-link teste-link-button" type="button" data-atalho="janela">Janela</button>
+                  <button class="ds-link teste-link-button" type="button" data-atalho="cores">Cores</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="ds-card" id="resposta" tabindex="-1">
+          <div class="ds-card__header">
+            <h2 class="ds-card__title teste-card-title">Resposta</h2>
+          </div>
+          <div class="ds-card__body teste-stack">
+            <div class="teste-row" id="resposta-estado" hidden>
+              <div class="ds-spinner-status" id="chamada-spinner" role="status" hidden>
+                <span class="ds-spinner" aria-hidden="true"></span>
+                <span class="ds-spinner-status__text">Chamando o MCP</span>
+              </div>
+              <span class="teste-muted" id="tempo-chamada"></span>
+            </div>
+            <div id="resposta-alerta" hidden></div>
+            <div id="resposta-vazio" class="ds-empty">
+              <span class="ds-empty__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none">
+                  <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </span>
+              <p class="ds-empty__title">Nenhuma chamada ainda</p>
+              <p class="ds-empty__text">
+                Escolha uma ferramenta ou use um dos exemplos para ver o resultado.
+              </p>
+            </div>
+            <div class="ds-tabs" id="resposta-tabs" hidden>
+              <div class="ds-tabs__list" role="tablist" aria-label="Formato da resposta">
+                <button
+                  class="ds-tabs__tab"
+                  type="button"
+                  role="tab"
+                  id="tab-legivel"
+                  aria-selected="true"
+                  aria-controls="painel-legivel"
+                  tabindex="0"
+                >
+                  Legível
+                </button>
+                <button
+                  class="ds-tabs__tab"
+                  type="button"
+                  role="tab"
+                  id="tab-json"
+                  aria-selected="false"
+                  aria-controls="painel-json"
+                  tabindex="-1"
+                >
+                  JSON
+                </button>
+              </div>
+              <div
+                class="ds-tabs__panel"
+                role="tabpanel"
+                id="painel-legivel"
+                aria-labelledby="tab-legivel"
+                tabindex="0"
+              >
+                <div class="teste-result">
+                <div class="teste-preview" id="preview-bloco" hidden>
+                  <h3 class="teste-heading">Prévia</h3>
+                  <div class="teste-preview-controls">
+                    <div class="ds-field">
+                      <label class="ds-label" for="marca-preview">Marca do exemplo</label>
+                      <select class="ds-select" id="marca-preview" name="marca-preview" disabled></select>
+                    </div>
+                    <div class="ds-field">
+                      <label class="ds-label" for="exemplo-select">Exemplo</label>
+                      <select class="ds-select" id="exemplo-select" name="exemplo-select"></select>
+                    </div>
+                  </div>
+                  <div id="preview-alerta" hidden></div>
+                  <iframe
+                    class="teste-frame"
+                    id="preview-frame"
+                    title="Prévia do exemplo"
+                    sandbox=""
+                  ></iframe>
+                  <div class="teste-code-header">
+                    <h3 class="teste-heading">Código HTML</h3>
+                    <button class="ds-link teste-link-button" type="button" id="copiar-html">
+                      Copiar HTML
+                    </button>
+                  </div>
+                  <pre class="teste-code" id="exemplo-codigo" tabindex="0" role="region" aria-label="Código HTML"></pre>
+                </div>
+                  <div id="resposta-legivel"></div>
+                </div>
+              </div>
+              <div
+                class="ds-tabs__panel"
+                role="tabpanel"
+                id="painel-json"
+                aria-labelledby="tab-json"
+                tabindex="0"
+                hidden
+              >
+                <pre class="teste-code teste-json" id="resposta-json" tabindex="0" role="region" aria-label="Resposta em JSON"></pre>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

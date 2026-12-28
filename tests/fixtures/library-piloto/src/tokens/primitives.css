@@ -1,0 +1,38 @@
+/* Primitivos compartilhados. Escala inspirada no Bootstrap 5, em rem. */
+
+:root {
+  /* Espaço: 0, 4, 8, 16, 24, 32, 48, 64 */
+  --ds-space-0: 0;
+  --ds-space-1: 0.25rem;
+  --ds-space-2: 0.5rem;
+  --ds-space-3: 1rem;
+  --ds-space-4: 1.5rem;
+  --ds-space-5: 2rem;
+  --ds-space-6: 3rem;
+  --ds-space-7: 4rem;
+
+  /* Raio: 0, 4, 8, 16, pill */
+  --ds-radius-none: 0;
+  --ds-radius-sm: 0.25rem;
+  --ds-radius-md: 0.5rem;
+  --ds-radius-lg: 1rem;
+  --ds-radius-pill: 9999px;
+
+  /* Sombra */
+  --ds-shadow-none: none;
+  --ds-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.06);
+  --ds-shadow-md: 0 4px 12px rgb(0 0 0 / 0.08);
+  --ds-shadow-lg: 0 12px 32px rgb(0 0 0 / 0.12);
+
+  /* Camadas */
+  --ds-z-base: 0;
+  --ds-z-dropdown: 1000;
+  --ds-z-sticky: 1020;
+  --ds-z-overlay: 1040;
+  --ds-z-modal: 1050;
+  --ds-z-toast: 1080;
+
+  /* Foco */
+  --ds-focus-width: 2px;
+  --ds-focus-offset: 2px;
+}

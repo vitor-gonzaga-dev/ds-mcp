@@ -1,0 +1,48 @@
+/* DS — light. Grafite da logo como principal; violeta da logo como destaque. */
+
+[data-brand="ds"] {
+  --ds-color-primary: #18181b;
+  --ds-color-primary-hover: #3f3f46;
+  --ds-color-on-primary: #ffffff;
+
+  --ds-color-secondary: #6d28d9;
+  --ds-color-on-secondary: #ffffff;
+
+  --ds-color-bg: #ffffff;
+  --ds-color-surface: #f4f4f5;
+
+  --ds-color-text: #18181b;
+  --ds-color-text-muted: #52525b;
+  --ds-color-border: #e4e4e7;
+
+  --ds-color-success: #198754;
+  --ds-color-warning: #ffc107;
+  --ds-color-error: #dc3545;
+  --ds-color-error-text: #c82333;
+
+  --ds-color-link: #7c3aed;
+  --ds-color-link-hover: #5b21b6;
+  --ds-color-focus: #7c3aed;
+
+  --ds-button-primary-bg: var(--ds-color-primary);
+  --ds-button-primary-bg-hover: var(--ds-color-primary-hover);
+  --ds-button-primary-fg: #ffffff;
+  --ds-button-secondary-bg: #ede9fe;
+  --ds-button-secondary-bg-hover: #ddd6fe;
+  --ds-button-secondary-fg: #5b21b6;
+
+  --ds-status-neutral-text: var(--ds-color-text);
+  --ds-status-primary-bg: #ede9fe;
+  --ds-status-primary-text: #5b21b6;
+  --ds-status-error-text: var(--ds-color-error-text);
+  --ds-status-primary-soft: #f3e8ff;
+  --ds-status-primary-line: #ddd6fe;
+  --ds-status-primary-solid: #18181b;
+
+  --ds-chart-1: #7c3aed;
+  --ds-chart-2: #ea580c;
+  --ds-chart-3: #0f766e;
+  --ds-chart-4: #0891b2;
+  --ds-chart-5: #854d0e;
+  --ds-chart-6: #be185d;
+}

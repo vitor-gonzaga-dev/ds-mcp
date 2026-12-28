@@ -1,0 +1,130 @@
+{
+  "id": "input",
+  "cssFile": "src/components/input.css",
+  "name": "Campos",
+  "shortDescription": "Entrada de texto, área de texto e lista, com rótulo, ajuda e erro.",
+  "description": "Campo de texto, área de texto e select, com rótulo, ajuda e erro no mesmo grupo.",
+  "category": "formulario",
+  "previewPages": ["campos"],
+  "synonyms": {
+    "pt": ["campos", "campo", "entrada"],
+    "en": ["input", "field", "fields"]
+  },
+  "whenToUse": [
+    "Quando a pessoa precisa digitar um texto curto, um texto longo ou escolher um item numa lista nativa."
+  ],
+  "whenNotToUse": [
+    "Para ligar e desligar: use Switch.",
+    "Para escolher com busca: use Combobox."
+  ],
+  "parts": [
+    {
+      "id": "input",
+      "name": "Campo de texto",
+      "synonyms": { "pt": ["campo de texto", "input"], "en": ["text field", "input"] },
+      "shortDescription": "Entrada de texto de uma linha.",
+      "exampleId": "texto"
+    },
+    {
+      "id": "textarea",
+      "name": "Área de texto",
+      "synonyms": { "pt": ["area de texto", "área de texto"], "en": ["textarea"] },
+      "shortDescription": "Entrada de texto com várias linhas.",
+      "exampleId": "area-de-texto"
+    },
+    {
+      "id": "select",
+      "name": "Select",
+      "synonyms": { "pt": ["lista", "selecao", "seleção"], "en": ["select", "dropdown"] },
+      "shortDescription": "Lista nativa de opções.",
+      "exampleId": "select"
+    }
+  ],
+  "examples": [
+    {
+      "id": "texto",
+      "title": "Texto",
+      "part": "input",
+      "html": "<div class=\"ds-field\">\n  <label class=\"ds-label\" for=\"nome\">Nome</label>\n  <input class=\"ds-input\" id=\"nome\" name=\"nome\" type=\"text\" aria-describedby=\"nome-ajuda\" />\n  <p class=\"ds-help\" id=\"nome-ajuda\">Como aparece no documento.</p>\n</div>",
+      "previewFragment": "catalog/fragments/campos/exemplo-texto.html"
+    },
+    {
+      "id": "somente-leitura",
+      "title": "Somente leitura",
+      "part": "input",
+      "html": "<div class=\"ds-field\">\n  <label class=\"ds-label\" for=\"codigo\">Código</label>\n  <input class=\"ds-input\" id=\"codigo\" name=\"codigo\" type=\"text\" value=\"CONTA-2048\" readonly />\n</div>",
+      "previewFragment": "catalog/fragments/campos/exemplo-somente-leitura.html"
+    },
+    {
+      "id": "desabilitado",
+      "title": "Desabilitado",
+      "part": "input",
+      "html": "<div class=\"ds-field\">\n  <label class=\"ds-label\" for=\"bloqueado\">Campo desabilitado</label>\n  <input class=\"ds-input\" id=\"bloqueado\" name=\"bloqueado\" type=\"text\" value=\"Indisponível\" disabled />\n</div>",
+      "previewFragment": "catalog/fragments/campos/exemplo-desabilitado.html"
+    },
+    {
+      "id": "invalido",
+      "title": "Inválido",
+      "part": "input",
+      "html": "<div class=\"ds-field\">\n  <label class=\"ds-label\" for=\"cpf\">CPF</label>\n  <input class=\"ds-input\" id=\"cpf\" name=\"cpf\" type=\"text\" value=\"000\" aria-invalid=\"true\" aria-describedby=\"cpf-erro\" />\n  <p class=\"ds-error\" id=\"cpf-erro\">Informe um CPF válido.</p>\n</div>",
+      "previewFragment": "catalog/fragments/campos/exemplo-invalido.html"
+    },
+    {
+      "id": "area-de-texto",
+      "title": "Área de texto",
+      "part": "textarea",
+      "html": "<div class=\"ds-field\">\n  <label class=\"ds-label\" for=\"obs\">Observação</label>\n  <textarea class=\"ds-textarea\" id=\"obs\" name=\"obs\" placeholder=\"Escreva uma observação\"></textarea>\n</div>",
+      "previewFragment": "catalog/fragments/campos/exemplo-area-de-texto.html"
+    },
+    {
+      "id": "select",
+      "title": "Select",
+      "part": "select",
+      "html": "<div class=\"ds-field\">\n  <label class=\"ds-label\" for=\"cidade\">Cidade</label>\n  <select class=\"ds-select\" id=\"cidade\" name=\"cidade\">\n    <option value=\"\">Selecione</option>\n    <option value=\"sp\">São Paulo</option>\n    <option value=\"rj\">Rio de Janeiro</option>\n  </select>\n</div>",
+      "previewFragment": "catalog/fragments/campos/exemplo-select.html"
+    },
+    {
+      "id": "sobre-surface",
+      "title": "Sobre surface",
+      "part": "input",
+      "html": "<div class=\"ds-field\">\n  <label class=\"ds-label\" for=\"surface\">Campo sobre surface</label>\n  <input class=\"ds-input\" id=\"surface\" name=\"surface\" type=\"text\" placeholder=\"Borda visível sobre surface\" />\n</div>",
+      "previewFragment": "catalog/fragments/campos/exemplo-sobre-surface.html"
+    }
+  ],
+  "fragments": {
+    "comoUsar": "catalog/fragments/campos/como-usar.html",
+    "comoUsarTexto": "catalog/fragments/campos/como-usar-texto.html",
+    "composicao": "catalog/fragments/campos/composicao.html",
+    "variantes": "catalog/fragments/campos/variantes.html",
+    "estados": "catalog/fragments/campos/estados.html",
+    "acessibilidade": "catalog/fragments/campos/acessibilidade.html",
+    "app": "catalog/fragments/campos/app.html"
+  },
+  "classes": [
+    { "name": "ds-field", "role": "part", "description": "Grupo do campo." },
+    { "name": "ds-label", "role": "part", "description": "Rótulo." },
+    { "name": "ds-input", "role": "base", "description": "Campo de texto." },
+    { "name": "ds-textarea", "role": "base", "description": "Área de texto." },
+    { "name": "ds-select", "role": "base", "description": "Lista de opções." },
+    { "name": "ds-help", "role": "part", "description": "Texto de ajuda." },
+    { "name": "ds-error", "role": "part", "description": "Mensagem de erro." }
+  ],
+  "attributes": [
+    { "name": "readonly", "values": ["presença"], "required": false, "setBy": "html", "description": "Somente leitura." },
+    { "name": "disabled", "values": ["presença"], "required": false, "setBy": "html", "description": "Campo bloqueado." },
+    { "name": "aria-invalid", "values": ["true"], "required": false, "setBy": "app", "description": "Campo inválido." },
+    { "name": "multiple", "values": ["presença"], "required": false, "setBy": "html", "description": "Select em lista, sem seta." },
+    { "name": "size", "values": ["número"], "required": false, "setBy": "html", "description": "Com valor maior que 1, o select vira lista." }
+  ],
+  "cssProperties": [
+    { "name": "--ds-color-border-strong", "values": ["cor"], "required": false, "setBy": "theme", "description": "Borda do controle." },
+    { "name": "--ds-color-error-text", "values": ["cor"], "required": false, "setBy": "theme", "description": "Texto e borda do inválido." }
+  ],
+  "related": ["choice", "input-group", "search", "combobox"],
+  "dependsOn": [],
+  "accessibility": "O rótulo se liga ao campo com for e id. Ajuda e erro entram em aria-describedby.",
+  "javascript": {
+    "libraryProvidesJs": false,
+    "appMustHandle": ["for", "id", "aria-describedby", "aria-invalid", "required", "validação"]
+  }
+}

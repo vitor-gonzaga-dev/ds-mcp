@@ -1,0 +1,27 @@
+{
+  "id": "cores",
+  "name": "Cores",
+  "shortDescription": "Papéis semânticos de cor.",
+  "synonyms": { "pt": ["cor", "cores"], "en": ["color", "colors"] },
+  "previewPage": "cores",
+  "guidelines": ["Use só os tokens devolvidos."],
+  "tokenGroups": [
+    {
+      "id": "marca",
+      "name": "Marca",
+      "description": "Cor principal.",
+      "tokens": ["--ds-color-primary", "--ds-color-link"]
+    }
+  ],
+  "classes": [],
+  "examples": [
+    {
+      "id": "amostra",
+      "title": "Amostra",
+      "html": "<p style=\"color: var(--ds-color-primary)\">Texto da marca</p>"
+    }
+  ],
+  "valoresFalsos": {
+    "--ds-color-primary": "#ffffff"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "tipografia",
+  "name": "Tipografia",
+  "shortDescription": "Escala de tipo.",
+  "synonyms": { "pt": ["tipografia"], "en": ["typography"] },
+  "previewPage": "tipografia",
+  "guidelines": ["A stack é a mesma em todas as marcas."],
+  "tokenGroups": [
+    {
+      "id": "tamanho",
+      "name": "Tamanho",
+      "description": "Tamanho médio.",
+      "tokens": ["--ds-font-size-md"]
+    }
+  ],
+  "classes": [],
+  "examples": [
+    {
+      "id": "corpo",
+      "title": "Corpo",
+      "html": "<p>Texto de corpo.</p>"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "fallback": {
+    "id": "fallback",
+    "name": "Fallback",
+    "cssFile": "src/tokens/semantic.css"
+  },
+  "brands": [
+    {
+      "id": "nubank",
+      "name": "Nubank",
+      "cssFile": "src/themes/nubank.css",
+      "approximateColors": true
+    }
+  ],
+  "applyExample": "<html lang=\"pt-BR\" data-brand=\"nubank\">",
+  "notes": ["Fixture de teste."]
+}

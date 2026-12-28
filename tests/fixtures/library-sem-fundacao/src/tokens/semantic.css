@@ -1,0 +1,5 @@
+:root {
+  --ds-color-primary: #111111;
+  --ds-color-link: var(--ds-color-primary);
+  --ds-color-bg: #ffffff;
+}

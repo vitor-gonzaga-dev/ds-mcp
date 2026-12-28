@@ -1,0 +1,51 @@
+{
+  "name": "ds-mcp",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Servidor MCP só de leitura para a biblioteca ds-components.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Vitor Gonzaga",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vitor-gonzaga-dev/ds-mcp.git"
+  },
+  "homepage": "https://github.com/vitor-gonzaga-dev/ds-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/vitor-gonzaga-dev/ds-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ds-components",
+    "design-system",
+    "css"
+  ],
+  "files": [
+    "dist",
+    "src",
+    "teste",
+    "tsconfig.json",
+    "tsconfig.teste.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "teste": "tsc -p tsconfig.json && tsc -p tsconfig.teste.json && node dist-teste/server.js",
+    "test": "tsc -p tsconfig.json && tsc -p tsconfig.teste.json && tsc -p tsconfig.test.json && node --test dist-tests/tests/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "ds-components": "github:vitor-gonzaga-dev/ds-components#v0.2.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.0"
+  }
+}

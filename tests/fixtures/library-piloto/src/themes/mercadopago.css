@@ -1,0 +1,49 @@
+/* Mercado Pago — light. Valores aproximados para demonstração. */
+
+[data-brand="mercadopago"] {
+  --ds-color-primary: #009ee3;
+  --ds-color-primary-hover: #0081ba;
+  --ds-color-on-primary: #ffffff; /* contraste ~3,0:1 — só texto grande (24px, ou 18,66px em negrito) */
+
+  --ds-color-secondary: #ffe600;
+  --ds-color-on-secondary: #2d3277;
+
+  --ds-color-bg: #ffffff;
+  --ds-color-surface: #f5f5f5;
+
+  --ds-color-text: #4b4b4b;
+  --ds-color-text-muted: #6f6f6f;
+  --ds-color-border: #e6e6e6;
+
+  --ds-color-success: #00a650;
+  --ds-color-warning: #ff7733;
+  --ds-color-error: #f23d4f;
+  --ds-color-error-text: #c42838; /* texto e borda inválida; passa 4,5:1 em bg e surface */
+
+  --ds-color-link: #0077ab;
+  --ds-color-link-hover: #006894;
+  --ds-color-focus: #0081ba;
+
+  /* Primária da marca não passa 4,5:1 com texto pequeno; o botão usa o tom acessível. */
+  --ds-button-primary-bg: var(--ds-color-link);
+  --ds-button-primary-bg-hover: var(--ds-color-link-hover);
+  --ds-button-primary-fg: #ffffff;
+  --ds-button-secondary-bg: var(--ds-color-secondary);
+  --ds-button-secondary-bg-hover: #e0ca00;
+  --ds-button-secondary-fg: var(--ds-color-on-secondary);
+
+  --ds-status-neutral-text: var(--ds-color-text);
+  --ds-status-primary-bg: #d9f0fb;
+  --ds-status-primary-text: var(--ds-color-link-hover);
+  --ds-status-error-text: var(--ds-color-error-text);
+  --ds-status-primary-soft: #eef6fa;
+  --ds-status-primary-line: #b7d9ea;
+  --ds-status-primary-solid: var(--ds-button-primary-bg);
+
+  --ds-chart-1: #0077ab;
+  --ds-chart-2: #d97200;
+  --ds-chart-3: #1a9a6c;
+  --ds-chart-4: #6a4ce2;
+  --ds-chart-5: #c79000;
+  --ds-chart-6: #d6457f;
+}

@@ -1,0 +1,49 @@
+/* Itaú — light. Valores aproximados para demonstração. */
+
+[data-brand="itau"] {
+  --ds-color-primary: #ec7000;
+  --ds-color-primary-hover: #c25c00;
+  --ds-color-on-primary: #ffffff; /* contraste ~3,05:1 — só texto grande (24px, ou 18,66px em negrito) */
+
+  --ds-color-secondary: #000066;
+  --ds-color-on-secondary: #ffffff;
+
+  --ds-color-bg: #ffffff;
+  --ds-color-surface: #fafaf8;
+
+  --ds-color-text: #4c4c4c;
+  --ds-color-text-muted: #6f6f6f;
+  --ds-color-border: #dadada;
+
+  --ds-color-success: #007a3d;
+  --ds-color-warning: #8a6d00;
+  --ds-color-error: #c8102e;
+  --ds-color-error-text: #c8102e;
+
+  --ds-color-link: #b35400;
+  --ds-color-link-hover: #8f4300;
+  --ds-color-focus: #c25c00;
+
+  /* Primária da marca não passa 4,5:1 com texto pequeno; o botão usa o tom acessível. */
+  --ds-button-primary-bg: var(--ds-color-link);
+  --ds-button-primary-bg-hover: var(--ds-color-link-hover);
+  --ds-button-primary-fg: #ffffff;
+  --ds-button-secondary-bg: var(--ds-color-secondary);
+  --ds-button-secondary-bg-hover: #1f1f99;
+  --ds-button-secondary-fg: var(--ds-color-on-secondary);
+
+  --ds-status-neutral-text: var(--ds-color-text);
+  --ds-status-primary-bg: #fcead9;
+  --ds-status-primary-text: var(--ds-color-link-hover);
+  --ds-status-error-text: var(--ds-color-error-text);
+  --ds-status-primary-soft: #fff6ee;
+  --ds-status-primary-line: #f0d4b8;
+  --ds-status-primary-solid: var(--ds-button-primary-bg);
+
+  --ds-chart-1: #b35400;
+  --ds-chart-2: #2a78d6;
+  --ds-chart-3: #1a9a6c;
+  --ds-chart-4: #7a4fd0;
+  --ds-chart-5: #c79000;
+  --ds-chart-6: #d6457f;
+}
