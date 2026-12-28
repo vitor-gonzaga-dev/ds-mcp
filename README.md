@@ -157,7 +157,7 @@ Depois de ligar o servidor, você pode fazer perguntas normais ao assistente.
 | Ferramenta | O que faz | Exemplo de pergunta |
 | --- | --- | --- |
 | `listar_componentes` | Lista os componentes disponíveis. Pode filtrar por categoria: `acao`, `formulario`, `feedback`, `navegacao`, `sobreposicao`, `dados`, `grafico` ou `layout`. | "Quais componentes do ds-components posso usar em um formulário?" |
-| `obter_componente` | Mostra a documentação, a instalação e exemplos de HTML de um componente. | "Como faço um botão com o ds-components? Mostre o HTML." |
+| `obter_componente` | Mostra a documentação, a instalação, exemplos de HTML e notas para converter o HTML em JSX (`frameworkNotes`). | "Como faço um botão com o ds-components? Mostre o HTML." |
 | `listar_temas` | Lista os temas de cores e explica como aplicar cada um. | "Quais temas o ds-components tem e como uso o tema do Nubank?" |
 | `obter_fundacao` | Mostra as regras e os valores de cores, tipografia, espaço, foco, animações e contraste. | "Quais são as regras de tipografia do ds-components?" |
 | `sugerir_componente` | Sugere até três componentes quando você não sabe o nome ou escreve o nome errado. | "Qual componente do ds-components mostra um aviso que some sozinho?" |
@@ -233,7 +233,7 @@ O servidor precisa da `ds-components` `0.2.0` ou maior, com a pasta `catalog`. A
 Se você usa a biblioteca instalada com o `ds-mcp`, atualize o projeto com `git pull`, `npm install` e `npm run build`. Se você definiu `DS_COMPONENTS_PATH`, atualize essa cópia da biblioteca ou remova a variável para usar a biblioteca padrão. No seu próprio projeto, você pode instalar a versão compatível com:
 
 ```sh
-npm install --allow-git=root github:vitor-gonzaga-dev/ds-components#v0.2.0
+npm install --allow-git=root github:vitor-gonzaga-dev/ds-components#v0.2.1
 ```
 
 ### O caminho está errado
@@ -254,7 +254,7 @@ Se a instalação for bloqueada, confira se você está na pasta `ds-mcp` e se o
 npm install --allow-git=root
 ```
 
-Para instalar a biblioteca diretamente em outro projeto com o npm 12, use `npm install --allow-git=root github:vitor-gonzaga-dev/ds-components#v0.2.0` na pasta desse projeto.
+Para instalar a biblioteca diretamente em outro projeto com o npm 12, use `npm install --allow-git=root github:vitor-gonzaga-dev/ds-components#v0.2.1` na pasta desse projeto.
 
 ## Licença
 

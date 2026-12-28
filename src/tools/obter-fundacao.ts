@@ -3,6 +3,7 @@ import {
   findFoundation,
   loadFoundations,
 } from "../foundations.js";
+import { frameworkNotes } from "../framework-notes.js";
 import type { LoadedCatalog } from "../types.js";
 
 export function obterFundacao(
@@ -81,6 +82,7 @@ export function obterFundacao(
     })),
     classes: record.classes ?? [],
     examples: record.examples ?? [],
+    ...((record.examples ?? []).length > 0 ? { frameworkNotes } : {}),
   };
   return { isError: false as const, payload };
 }

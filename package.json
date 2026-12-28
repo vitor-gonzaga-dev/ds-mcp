@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/server": "2.6.0",
-    "ds-components": "github:vitor-gonzaga-dev/ds-components#v0.2.0",
+    "ds-components": "github:vitor-gonzaga-dev/ds-components#v0.2.1",
     "zod": "^4.0.0"
   },
   "devDependencies": {

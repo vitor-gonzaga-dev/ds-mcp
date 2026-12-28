@@ -176,6 +176,49 @@ describe("MCP com catálogo fixo", () => {
     });
   });
 
+  it("frameworkNotes em modal e o HTML do catálogo permanece igual", async () => {
+    const catalogModal = JSON.parse(
+      readFileSync(join(fixture, "catalog", "components", "modal.json"), "utf8"),
+    ) as { examples: Array<{ id: string; html: string }> };
+
+    await withClient(async (client) => {
+      const result = payloadOf(
+        await client.callTool({ name: "obter_componente", arguments: { nome: "modal" } }),
+      );
+      const notes = result.frameworkNotes as { react: string; todos: string };
+      assert.ok(notes?.react);
+      assert.ok(notes?.todos);
+      assert.match(notes.react, /command/);
+      assert.match(notes.react, /commandfor/);
+      assert.match(notes.react, /show-modal/);
+
+      const examples = result.examples as Array<{ id: string; html: string }>;
+      for (const catalogExample of catalogModal.examples) {
+        const returned = examples.find((item) => item.id === catalogExample.id);
+        assert.equal(returned?.html, catalogExample.html, catalogExample.id);
+      }
+    });
+  });
+
+  it("obter_fundacao com exemplos traz frameworkNotes", async () => {
+    const foundationFixture = join(repoRoot, "tests", "fixtures", "library-com-fundacao");
+    await withClient(
+      async (client) => {
+        const result = payloadOf(
+          await client.callTool({
+            name: "obter_fundacao",
+            arguments: { assunto: "tipografia" },
+          }),
+        );
+        assert.ok((result.examples as unknown[]).length > 0);
+        const notes = result.frameworkNotes as { react: string; todos: string };
+        assert.ok(notes?.react);
+        assert.match(notes.react, /commandfor/);
+      },
+      { DS_COMPONENTS_PATH: foundationFixture },
+    );
+  });
+
   it("textarea resolve a parte de input", async () => {
     await withClient(async (client) => {
       const result = payloadOf(
@@ -196,11 +239,11 @@ describe("MCP com catálogo fixo", () => {
     });
   });
 
-  it("lê a versão 0.2.0 da biblioteca resolvida", () => {
+  it("lê a versão 0.2.1 da biblioteca resolvida", () => {
     const pkg = JSON.parse(readFileSync(join(libraryPath, "package.json"), "utf8")) as {
       version: string;
     };
-    assert.equal(pkg.version, "0.2.0");
+    assert.equal(pkg.version, "0.2.1");
   });
 });
 

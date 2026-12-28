@@ -63,7 +63,7 @@ function createServer() {
     "obter_componente",
     {
       description:
-        "Consulte esta tool antes de escrever HTML. Devolve a documentação, a instalação e o HTML limpo do componente. Só valem as classes devolvidas aqui; não invente classes, atributos nem propriedades CSS. Se a consulta for de fundação, como tipografia ou cor, use obter_fundacao.",
+        "Consulte esta tool antes de escrever HTML. Devolve a documentação, a instalação e o HTML limpo do componente. Em projeto React, converta esse HTML para JSX seguindo o campo frameworkNotes da resposta. Só valem as classes devolvidas aqui; não invente classes, atributos nem propriedades CSS. Se a consulta for de fundação, como tipografia ou cor, use obter_fundacao.",
       inputSchema: z.object({
         nome: z
           .string()

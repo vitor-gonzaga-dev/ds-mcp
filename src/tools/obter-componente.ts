@@ -1,4 +1,5 @@
 import { assemblePart, buildInstall, publicExample } from "../catalog.js";
+import { frameworkNotes } from "../framework-notes.js";
 import { foundationPointer, matchFoundationQuery } from "../foundations.js";
 import { suggestComponents } from "../suggest.js";
 import type { LoadedCatalog } from "../types.js";
@@ -93,6 +94,7 @@ export function obterComponente(catalog: LoadedCatalog, nome: string) {
       related: component.related,
       dependsOn: component.dependsOn,
       install: buildInstall(catalog, component),
+      frameworkNotes,
     };
     return { isError: false as const, text: JSON.stringify(payload), payload };
   }
